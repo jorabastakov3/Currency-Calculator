@@ -1,11 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <rect width="512" height="512" fill="#000000"/>
-  <g fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M116 191 A154 154 0 0 1 401 203"/>
-    <path d="M367 185 L401 203 L415 168"/>
-    <path d="M396 321 A154 154 0 0 1 111 309"/>
-    <path d="M145 327 L111 309 L97 344"/>
-    <line x1="256" y1="166" x2="256" y2="346"/>
-    <path d="M294 188 H236 A34 34 0 0 0 236 256 H276 A34 34 0 0 1 276 324 H218"/>
+<svg xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#000"/>
+  <path fill="#FFF" d="M241 89 A168 168 0 0 1
+    385 148 L398 137 L404 190 L353 174 L366 163
+    A144 144 0 0 0 243 113 Z"/>
+  <path fill="#FFF" d="M271 423 A168 168 0 0 1
+    127 364 L114 375 L108 322 L159 338 L146 349
+    A144 144 0 0 0 269 399 Z"/>
+  <g transform="translate(8 -6)">
+    <path fill="#FFF" d="M178 282 A74 28 0 0 1
+      326 282 V326 A74 28 0 0 1 178 326 Z"/>
+    <path fill="#000" stroke="#000"
+      stroke-width="14" stroke-linejoin="round"
+      d="M100 234 A74 28 0 0 1 248 234 V278
+      A74 28 0 0 1 100 278 Z"/>
+    <path fill="#FFF" d="M100 234 A74 28 0 0 1
+      248 234 V278 A74 28 0 0 1 100 278 Z"/>
+    <ellipse cx="174" cy="234" rx="56" ry="15"
+      fill="#000"/>
+    <path fill="#000" stroke="#000"
+      stroke-width="14" stroke-linejoin="round"
+      d="M174 186 A76 29 0 0 1 326 186 V232
+      A76 29 0 0 1 174 232 Z"/>
+    <path fill="#FFF" d="M174 186 A76 29 0 0 1
+      326 186 V232 A76 29 0 0 1 174 232 Z"/>
+    <ellipse cx="250" cy="186" rx="57" ry="15.5"
+      fill="#000"/>
+    <circle cx="306" cy="300" r="93" fill="#000"/>
+    <circle cx="306" cy="300" r="82" fill="#FFF"/>
+    <circle cx="306" cy="300" r="62" fill="#000"/>
+    <g fill="none" stroke="#FFF">
+      <line x1="306" y1="252" x2="306" y2="348"
+        stroke-width="13"/>
+      <path stroke-width="14" d="M328 281
+        C323 268 284 268 284 285
+        C284 300 329 300 329 315
+        C329 332 289 332 284 319"/>
+    </g>
   </g>
 </svg>
